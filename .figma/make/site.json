@@ -1,0 +1,10 @@
+{
+  "description": "A role-based flood emergency coordination platform for Malaysian response teams to manage requests, incidents, responders, resources and operational intelligence.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
